@@ -1,0 +1,16 @@
+{
+  "name": "advanced-drone-logistics",
+  "version": "1.0.1",
+  "title": "Advanced Drone Logistics: Dispatch, Command Hub & Inertialess Drones",
+  "author": "Dmitrii Berezhnyi (mrfox365)",
+  "contact": "mrfoxxx365@gmail.com",
+  "homepage": "https://github.com/mrfox365",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0.0",
+    "space-age >= 2.0.0"
+  ],
+  "quality_required": true,
+  "space_travel_required": true,
+  "description": "Adds next-generation roboports (Drone Dispatch Center and Command Drone Hub), bladeless Ion and Inertialess robots, charging port expansion, charging speed upgrades, and infinite drone battery research."
+}

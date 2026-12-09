@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-06
+  Bugfixes:
+    - Fixed roboport upgrades wiping robot request filters, logistic sections, and inventory slot filters when completing Charging Port Expansion or Charging Speed research.
+    - Fixed open roboport windows closing automatically when a charging port or charging speed technology finishes researching.
+    - Switched roboport prototype upgrades to in-place fast_replace with full fallback state preservation across vanilla Roboports, Drone Dispatch Centers, and Command Drone Hubs.
